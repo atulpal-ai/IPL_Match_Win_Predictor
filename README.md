@@ -1,77 +1,147 @@
-# 🏏 IPL Cricket Win Predictor
+# 🏏 IPL Match Win Predictor
 
-A Machine Learning project that predicts the **winning probability of an IPL match** based on real-time match conditions like runs, wickets, balls left, and teams.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-6C63FF?style=for-the-badge)
 
----
+## Overview
 
-## 🚀 Live Demo
+An interactive machine learning application that predicts IPL match win probabilities during a run chase using match conditions and a trained Logistic Regression model.
 
-👉 https://ipl-cricket-win-predictor.streamlit.app
+## Live Demo
 
----
+[![Launch Application](https://img.shields.io/badge/Launch-Live_Application-FF4B4B?style=for-the-badge&logo=streamlit)](https://ipl-cricket-win-predictor.streamlit.app)
 
-## 📌 Features
+## Application Preview
 
-* Predict win probability in real-time
-* Interactive web app using Streamlit
-* Supports all IPL teams including Gujarat Titans & Lucknow Super Giants
-* Clean and simple UI
+![Application Interface](app-interface.png)
 
----
+### Prediction Results
 
-## 🧠 Tech Stack
+![Prediction Results](prediction-result.png)
 
-* Python
-* Pandas, NumPy
-* Scikit-learn
-* Streamlit
+## Key Features
 
----
+- Interactive Streamlit web application.
+- Win probability prediction for both teams.
+- Support for 10 IPL teams.
+- Current and required run rate calculation.
+- Match input validation.
+- Visual probability progress bars.
+- Cloud deployment using Streamlit Community Cloud.
 
-## 📊 Model Details
+## Technology Stack
 
-* Algorithm: Logistic Regression
-* Accuracy: ~80%
-* Feature Engineering:
+| Category | Technology |
+|---|---|
+| Programming Language | Python |
+| Machine Learning | scikit-learn |
+| Algorithm | Logistic Regression |
+| Data Processing | Pandas, NumPy |
+| Web Application | Streamlit |
+| Model Serialization | Pickle |
+| Deployment | Streamlit Community Cloud |
 
-  * Current Run Rate (CRR)
-  * Required Run Rate (RRR)
-  * Runs left, balls left, wickets
+## Model Features
 
----
+The prediction model uses the following input features:
 
-## 📁 Project Structure
+- Batting team
+- Bowling team
+- Match city
+- Runs remaining
+- Balls remaining
+- Wickets remaining
+- Target
+- Current run rate (CRR)
+- Required run rate (RRR)
 
+## Example Prediction
+
+| Match Condition | Value |
+|---|---|
+| Batting Team | Chennai Super Kings |
+| Bowling Team | Mumbai Indians |
+| City | Mumbai |
+| Target | 180 |
+| Runs Remaining | 45 |
+| Balls Remaining | 30 |
+| Wickets Remaining | 6 |
+
+### Model Output
+
+| Team | Predicted Win Probability |
+|---|---:|
+| Chennai Super Kings | 54.55% |
+| Mumbai Indians | 45.45% |
+
+These probabilities are example model outputs, not guaranteed match results.
+
+## Project Structure
+
+```text
+IPL_Match_Win_Predictor/
+├── app.py
+├── pipe.pkl
+├── ipl_win_predictor.ipynb
+├── requirements.txt
+├── app-interface.png
+├── prediction-result.png
+└── README.md
 ```
-ipl-cricket-win-predictor/
-│── app.py
-│── pipe.pkl
-│── requirements.txt
-│── ipl_win_predictor.ipynb
+
+## Installation and Setup
+
+### Clone the repository
+
+```bash
+git clone https://github.com/atulpal-ai/IPL_Match_Win_Predictor.git
+cd IPL_Match_Win_Predictor
 ```
 
----
-
-## ⚙️ How to Run Locally
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
+```
+
+### Run the application
+
+```bash
 streamlit run app.py
 ```
 
----
+## Model Workflow
 
-## 📸 Screenshot
-![App Screenshot](Screenshot.png)
+1. Historical IPL data processing.
+2. Feature engineering.
+3. Logistic Regression model training.
+4. Model pipeline serialization.
+5. User input validation.
+6. Win probability prediction.
+7. Result visualization using Streamlit.
 
----
+## Limitations
 
-## 🙌 Author
+- Predictions depend on historical training data.
+- Match conditions are entered manually.
+- Player injuries, weather, and individual player form are not considered directly.
+- Prediction probabilities are estimates, not guarantees.
+
+## Future Improvements
+
+- Automated live match data integration.
+- Player-level feature engineering.
+- Comparison of multiple ML algorithms.
+- Probability calibration and enhanced model evaluation.
+- Automated testing.
+
+## Developer
 
 **Atul Pal**
 
----
+MCA (Artificial Intelligence & Machine Learning)
 
-## ⭐ If you like this project
-
-Give it a star ⭐ on GitHub!
+[LinkedIn](https://www.linkedin.com/in/atulpal-ai/) |
+[GitHub](https://github.com/atulpal-ai)
